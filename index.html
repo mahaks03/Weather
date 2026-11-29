@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0c4a6e">
+    <title>Skyline Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container">
+        <section class="intro" aria-labelledby="page-title">
+            <div class="brand-mark" aria-hidden="true">☼</div>
+            <div>
+                <p class="eyebrow">LIVE CONDITIONS</p>
+                <h1 id="page-title">Skyline Weather</h1>
+                <p class="subtitle">A clear view of what is happening outside.</p>
+            </div>
+        </section>
+
+        <section class="dashboard" aria-label="Weather search and results">
+            <div class="search-area">
+                <p class="section-label">Find a place</p>
+                <form class="search-box" id="searchForm">
+                    <label class="sr-only" for="cityInput">City name</label>
+                    <input id="cityInput" type="text" placeholder="Enter city name" >
+                    <button type="button" onclick="getweather(cityInput.value)">
+                        <span>Search</span>
+                        <span class="button-arrow" aria-hidden="true">→</span>
+                    </button>
+                </form>
+                <p class="message" id="message" role="status"></p>
+            </div>
+
+            <div class="weather-card">
+                <div class="card-topline">
+                    <span class="weather-dot" aria-hidden="true"></span>
+                    <span>Current weather</span>
+                </div>
+                <h2 class="city" id="city">Loading...</h2>
+                <div class="temperature" id="temperature">--°C</div>
+                <p class="condition" id="condition">Fetching current weather...</p>
+                <div class="card-footer">Updated moments ago <span aria-hidden="true">•</span> Metric</div>
+            </div>
+            </div>
+        </section>
+        <p class="footer-note">Simple forecasts for wherever the day takes you.</p>
+    </main>
+</body>
+<script src="main.js"></script>
+
+</html>
